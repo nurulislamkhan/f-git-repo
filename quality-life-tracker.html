@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quality of Life Tracker</title>
+    <link rel="stylesheet" href="quality-life-tracker.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <h1>Quality of Life Tracker</h1>
+            <p class="subtitle">A scientific assessment of your life quality across key dimensions</p>
+        </header>
+
+        <!-- Progress Bar -->
+        <div class="progress-container">
+            <div class="progress-bar" id="progressBar"></div>
+            <div class="progress-steps">
+                <span class="step active" data-step="1">Demographics</span>
+                <span class="step" data-step="2">Physical Health</span>
+                <span class="step" data-step="3">Mental Health</span>
+                <span class="step" data-step="4">Environment</span>
+                <span class="step" data-step="5">Career &amp; Income</span>
+                <span class="step" data-step="6">Relationships</span>
+                <span class="step" data-step="7">Hard Work</span>
+                <span class="step" data-step="8">Results</span>
+            </div>
+        </div>
+
+        <!-- Form Container -->
+        <form id="qualityForm" novalidate>
+
+            <!-- Step 1: Demographics -->
+            <section class="form-step active" id="step1">
+                <h2>Demographics</h2>
+                <p class="step-description">Let's start with some basic information about you.</p>
+
+                <div class="form-group">
+                    <label for="birthDate">Date of Birth</label>
+                    <input type="date" id="birthDate" name="birthDate" required>
+                    <span class="helper-text">Your age helps us contextualize your life quality score</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="gender">Gender</label>
+                    <select id="gender" name="gender" required>
+                        <option value="">Select your gender</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                        <option value="nonbinary">Non-binary</option>
+                        <option value="other">Prefer not to say</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="country">Country of Residence</label>
+                    <select id="country" name="country" required>
+                        <option value="">Select your country</option>
+                        <option value="high">High-income country (US, UK, Germany, etc.)</option>
+                        <option value="upper-mid">Upper-middle income (China, Brazil, Turkey, etc.)</option>
+                        <option value="lower-mid">Lower-middle income (India, Pakistan, Nigeria, etc.)</option>
+                        <option value="low">Low-income country (Afghanistan, Somalia, etc.)</option>
+                    </select>
+                </div>
+            </section>
+
+            <!-- Step 2: Physical Health (PHQ-15 Inspired) -->
+            <section class="form-step" id="step2">
+                <h2>Physical Health Assessment</h2>
+                <p class="step-description">Over the <strong>last 4 weeks</strong>, how much have you been bothered by the following problems?</p>
+
+                <div class="questionnaire">
+                    <div class="q-item">
+                        <p class="q-text">1. Stomach pain, nausea, or digestive problems</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="ph1" value="0" required> Not at all</label>
+                            <label><input type="radio" name="ph1" value="1"> A little</label>
+                            <label><input type="radio" name="ph1" value="2"> Quite a bit</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">2. Back pain or joint pain</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="ph2" value="0" required> Not at all</label>
+                            <label><input type="radio" name="ph2" value="1"> A little</label>
+                            <label><input type="radio" name="ph2" value="2"> Quite a bit</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">3. Headaches or migraines</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="ph3" value="0" required> Not at all</label>
+                            <label><input type="radio" name="ph3" value="1"> A little</label>
+                            <label><input type="radio" name="ph3" value="2"> Quite a bit</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">4. Feeling tired or having low energy</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="ph4" value="0" required> Not at all</label>
+                            <label><input type="radio" name="ph4" value="1"> A little</label>
+                            <label><input type="radio" name="ph4" value="2"> Quite a bit</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">5. Trouble sleeping (too much or too little)</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="ph5" value="0" required> Not at all</label>
+                            <label><input type="radio" name="ph5" value="1"> A little</label>
+                            <label><input type="radio" name="ph5" value="2"> Quite a bit</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">6. Shortness of breath or chest tightness</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="ph6" value="0" required> Not at all</label>
+                            <label><input type="radio" name="ph6" value="1"> A little</label>
+                            <label><input type="radio" name="ph6" value="2"> Quite a bit</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">7. Do you have any chronic medical conditions? (diabetes, hypertension, heart disease, etc.)</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="ph7" value="0" required> None</label>
+                            <label><input type="radio" name="ph7" value="1"> One condition</label>
+                            <label><input type="radio" name="ph7" value="2"> Multiple conditions</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">8. How would you rate your overall physical fitness?</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="ph8" value="0" required> Good / Active</label>
+                            <label><input type="radio" name="ph8" value="1"> Average</label>
+                            <label><input type="radio" name="ph8" value="2"> Poor / Sedentary</label>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Step 3: Mental Health (PHQ-9 / GAD-7 Inspired) -->
+            <section class="form-step" id="step3">
+                <h2>Mental Health Assessment</h2>
+                <p class="step-description">Over the <strong>last 2 weeks</strong>, how often have you been bothered by the following?</p>
+
+                <div class="questionnaire">
+                    <div class="q-item">
+                        <p class="q-text">1. Little interest or pleasure in doing things</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="mh1" value="0" required> Not at all</label>
+                            <label><input type="radio" name="mh1" value="1"> Several days</label>
+                            <label><input type="radio" name="mh1" value="2"> More than half the days</label>
+                            <label><input type="radio" name="mh1" value="3"> Nearly every day</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">2. Feeling down, depressed, or hopeless</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="mh2" value="0" required> Not at all</label>
+                            <label><input type="radio" name="mh2" value="1"> Several days</label>
+                            <label><input type="radio" name="mh2" value="2"> More than half the days</label>
+                            <label><input type="radio" name="mh2" value="3"> Nearly every day</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">3. Feeling nervous, anxious, or on edge</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="mh3" value="0" required> Not at all</label>
+                            <label><input type="radio" name="mh3" value="1"> Several days</label>
+                            <label><input type="radio" name="mh3" value="2"> More than half the days</label>
+                            <label><input type="radio" name="mh3" value="3"> Nearly every day</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">4. Not being able to stop or control worrying</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="mh4" value="0" required> Not at all</label>
+                            <label><input type="radio" name="mh4" value="1"> Several days</label>
+                            <label><input type="radio" name="mh4" value="2"> More than half the days</label>
+                            <label><input type="radio" name="mh4" value="3"> Nearly every day</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">5. Feeling lonely or isolated from others</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="mh5" value="0" required> Not at all</label>
+                            <label><input type="radio" name="mh5" value="1"> Several days</label>
+                            <label><input type="radio" name="mh5" value="2"> More than half the days</label>
+                            <label><input type="radio" name="mh5" value="3"> Nearly every day</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">6. Feeling bad about yourself or that you are a failure</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="mh6" value="0" required> Not at all</label>
+                            <label><input type="radio" name="mh6" value="1"> Several days</label>
+                            <label><input type="radio" name="mh6" value="2"> More than half the days</label>
+                            <label><input type="radio" name="mh6" value="3"> Nearly every day</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">7. Difficulty concentrating on things like reading or watching TV</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="mh7" value="0" required> Not at all</label>
+                            <label><input type="radio" name="mh7" value="1"> Several days</label>
+                            <label><input type="radio" name="mh7" value="2"> More than half the days</label>
+                            <label><input type="radio" name="mh7" value="3"> Nearly every day</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">8. How would you rate your overall mental well-being?</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="mh8" value="0" required> Excellent</label>
+                            <label><input type="radio" name="mh8" value="1"> Good</label>
+                            <label><input type="radio" name="mh8" value="2"> Fair</label>
+                            <label><input type="radio" name="mh8" value="3"> Poor</label>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Step 4: Environment / Surroundings -->
+            <section class="form-step" id="step4">
+                <h2>Living Environment</h2>
+                <p class="step-description">Tell us about your current living conditions and surroundings.</p>
+
+                <div class="questionnaire">
+                    <div class="q-item">
+                        <p class="q-text">1. How safe do you feel in your neighborhood?</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="env1" value="0" required> Very safe</label>
+                            <label><input type="radio" name="env1" value="1"> Somewhat safe</label>
+                            <label><input type="radio" name="env1" value="2"> Somewhat unsafe</label>
+                            <label><input type="radio" name="env1" value="3"> Very unsafe</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">2. How is the air quality and cleanliness of your area?</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="env2" value="0" required> Clean and healthy</label>
+                            <label><input type="radio" name="env2" value="1"> Mostly fine</label>
+                            <label><input type="radio" name="env2" value="2"> Somewhat polluted</label>
+                            <label><input type="radio" name="env2" value="3"> Heavily polluted</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">3. Do you have access to clean water, electricity, and internet?</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="env3" value="0" required> All reliably available</label>
+                            <label><input type="radio" name="env3" value="1"> Mostly available</label>
+                            <label><input type="radio" name="env3" value="2"> Frequently disrupted</label>
+                            <label><input type="radio" name="env3" value="3"> Often unavailable</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">4. How adequate is your housing? (space, condition, comfort)</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="env4" value="0" required> Very comfortable</label>
+                            <label><input type="radio" name="env4" value="1"> Adequate</label>
+                            <label><input type="radio" name="env4" value="2"> Cramped or in poor condition</label>
+                            <label><input type="radio" name="env4" value="3"> Severely inadequate</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">5. How easy is it to access healthcare and hospitals?</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="env5" value="0" required> Very accessible and affordable</label>
+                            <label><input type="radio" name="env5" value="1"> Accessible but expensive</label>
+                            <label><input type="radio" name="env5" value="2"> Somewhat difficult to access</label>
+                            <label><input type="radio" name="env5" value="3"> Very difficult or unavailable</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">6. Do you have access to parks, green spaces, or recreational areas?</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="env6" value="0" required> Yes, plenty nearby</label>
+                            <label><input type="radio" name="env6" value="1"> Some available</label>
+                            <label><input type="radio" name="env6" value="2"> Very limited</label>
+                            <label><input type="radio" name="env6" value="3"> None at all</label>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Step 5: Career & Income -->
+            <section class="form-step" id="step5">
+                <h2>Career &amp; Income</h2>
+                <p class="step-description">Tell us about your work life and financial situation.</p>
+
+                <div class="questionnaire">
+                    <div class="q-item">
+                        <p class="q-text">1. What is your current employment status?</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="ci1" value="0" required> Employed (full-time)</label>
+                            <label><input type="radio" name="ci1" value="1"> Employed (part-time) or freelancing</label>
+                            <label><input type="radio" name="ci1" value="2"> Unemployed but seeking work</label>
+                            <label><input type="radio" name="ci1" value="3"> Unemployed and not seeking</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">2. How satisfied are you with your current job/career?</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="ci2" value="0" required> Very satisfied</label>
+                            <label><input type="radio" name="ci2" value="1"> Somewhat satisfied</label>
+                            <label><input type="radio" name="ci2" value="2"> Dissatisfied</label>
+                            <label><input type="radio" name="ci2" value="3"> Very dissatisfied / N/A</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">3. Does your income cover your basic needs? (food, rent, bills)</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="ci3" value="0" required> Comfortably, with savings</label>
+                            <label><input type="radio" name="ci3" value="1"> Just enough</label>
+                            <label><input type="radio" name="ci3" value="2"> Struggling to make ends meet</label>
+                            <label><input type="radio" name="ci3" value="3"> Cannot cover basic needs</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">4. Do you feel your work is meaningful or fulfilling?</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="ci4" value="0" required> Very meaningful</label>
+                            <label><input type="radio" name="ci4" value="1"> Somewhat meaningful</label>
+                            <label><input type="radio" name="ci4" value="2"> Not really</label>
+                            <label><input type="radio" name="ci4" value="3"> Not at all / N/A</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">5. How is your work-life balance?</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="ci5" value="0" required> Excellent balance</label>
+                            <label><input type="radio" name="ci5" value="1"> Mostly balanced</label>
+                            <label><input type="radio" name="ci5" value="2"> Often overworked</label>
+                            <label><input type="radio" name="ci5" value="3"> Severely unbalanced</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">6. Do you have debt that causes you stress?</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="ci6" value="0" required> No debt / manageable</label>
+                            <label><input type="radio" name="ci6" value="1"> Some debt, minor stress</label>
+                            <label><input type="radio" name="ci6" value="2"> Significant debt stress</label>
+                            <label><input type="radio" name="ci6" value="3"> Crushing debt</label>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Step 6: Relationships -->
+            <section class="form-step" id="step6">
+                <h2>Relationships</h2>
+                <p class="step-description">Tell us about your connections with others.</p>
+
+                <div class="questionnaire">
+                    <div class="q-item">
+                        <p class="q-text">1. What is your relationship status?</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="rel1" value="0" required> In a happy relationship/marriage</label>
+                            <label><input type="radio" name="rel1" value="1"> Single and content</label>
+                            <label><input type="radio" name="rel1" value="2"> In a difficult relationship</label>
+                            <label><input type="radio" name="rel1" value="3"> Recently went through breakup/divorce</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">2. How would you describe your relationship with your family?</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="rel2" value="0" required> Very close and supportive</label>
+                            <label><input type="radio" name="rel2" value="1"> Good, with minor issues</label>
+                            <label><input type="radio" name="rel2" value="2"> Strained or distant</label>
+                            <label><input type="radio" name="rel2" value="3"> Broken or toxic</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">3. Do you have a reliable support system? (friends, mentors, community)</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="rel3" value="0" required> Strong support network</label>
+                            <label><input type="radio" name="rel3" value="1"> A few close people</label>
+                            <label><input type="radio" name="rel3" value="2"> Very limited support</label>
+                            <label><input type="radio" name="rel3" value="3"> No support at all</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">4. How often do you have meaningful social interactions?</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="rel4" value="0" required> Daily</label>
+                            <label><input type="radio" name="rel4" value="1"> Several times a week</label>
+                            <label><input type="radio" name="rel4" value="2"> Rarely</label>
+                            <label><input type="radio" name="rel4" value="3"> Almost never</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">5. Do you feel valued and respected by the people around you?</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="rel5" value="0" required> Always</label>
+                            <label><input type="radio" name="rel5" value="1"> Most of the time</label>
+                            <label><input type="radio" name="rel5" value="2"> Sometimes</label>
+                            <label><input type="radio" name="rel5" value="3"> Rarely or never</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">6. Have you experienced loss of a loved one recently?</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="rel6" value="0" required> No</label>
+                            <label><input type="radio" name="rel6" value="1"> Yes, but coping well</label>
+                            <label><input type="radio" name="rel6" value="2"> Yes, still struggling</label>
+                            <label><input type="radio" name="rel6" value="3"> Yes, deeply affected</label>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Step 7: Hard Work & Effort -->
+            <section class="form-step" id="step7">
+                <h2>Effort &amp; Hard Work</h2>
+                <p class="step-description">This section measures the effort you've put into building your life. Hard work doesn't always equal results - and that's what we want to highlight.</p>
+
+                <div class="questionnaire">
+                    <div class="q-item">
+                        <p class="q-text">1. How many hours per week do you actively work toward your goals?</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="hw1" value="3" required> 50+ hours</label>
+                            <label><input type="radio" name="hw1" value="2"> 30-50 hours</label>
+                            <label><input type="radio" name="hw1" value="1"> 10-30 hours</label>
+                            <label><input type="radio" name="hw1" value="0"> Less than 10 hours</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">2. Have you pursued education or skill development in the past year?</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="hw2" value="3" required> Actively learning / studying</label>
+                            <label><input type="radio" name="hw2" value="2"> Some courses or self-study</label>
+                            <label><input type="radio" name="hw2" value="1"> A little here and there</label>
+                            <label><input type="radio" name="hw2" value="0"> No learning activities</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">3. How consistent are you with your daily routines and habits?</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="hw3" value="3" required> Very disciplined</label>
+                            <label><input type="radio" name="hw3" value="2"> Mostly consistent</label>
+                            <label><input type="radio" name="hw3" value="1"> Inconsistent</label>
+                            <label><input type="radio" name="hw3" value="0"> No routine at all</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">4. When facing setbacks, how do you usually respond?</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="hw4" value="3" required> Persist and adapt</label>
+                            <label><input type="radio" name="hw4" value="2"> Try again after a break</label>
+                            <label><input type="radio" name="hw4" value="1"> Often feel discouraged</label>
+                            <label><input type="radio" name="hw4" value="0"> Tend to give up</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">5. Have you made sacrifices (time, comfort, money) to improve your life?</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="hw5" value="3" required> Significant sacrifices</label>
+                            <label><input type="radio" name="hw5" value="2"> Moderate sacrifices</label>
+                            <label><input type="radio" name="hw5" value="1"> Small sacrifices</label>
+                            <label><input type="radio" name="hw5" value="0"> No real sacrifices</label>
+                        </div>
+                    </div>
+
+                    <div class="q-item">
+                        <p class="q-text">6. Do you set goals and actively track your progress?</p>
+                        <div class="q-options">
+                            <label><input type="radio" name="hw6" value="3" required> Clear goals, regularly tracked</label>
+                            <label><input type="radio" name="hw6" value="2"> Some goals, loosely tracked</label>
+                            <label><input type="radio" name="hw6" value="1"> Vague goals, no tracking</label>
+                            <label><input type="radio" name="hw6" value="0"> No goals</label>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Step 8: Results -->
+            <section class="form-step" id="step8">
+                <div id="resultsContainer">
+                    <!-- Results populated by JavaScript -->
+                </div>
+            </section>
+
+            <!-- Navigation Buttons -->
+            <div class="form-nav">
+                <button type="button" class="btn btn-prev" id="prevBtn" onclick="changeStep(-1)">Previous</button>
+                <button type="button" class="btn btn-next" id="nextBtn" onclick="changeStep(1)">Next</button>
+                <button type="button" class="btn btn-submit" id="submitBtn" onclick="calculateResults()">Get My Results</button>
+            </div>
+
+        </form>
+
+        <!-- Footer -->
+        <footer class="app-footer">
+            <p>Quality of Life Tracker - A tool for self-reflection, not a medical diagnosis.</p>
+            <p class="disclaimer">If you are in crisis, please contact a mental health professional or crisis helpline.</p>
+        </footer>
+    </div>
+
+    <script src="quality-life-tracker.js"></script>
+</body>
+</html>
