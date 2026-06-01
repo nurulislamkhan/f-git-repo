@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout — ChillguyBD</title>
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#F6F4EF" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html">Chill<b>guy</b>BD</a>
+      <span style="margin-left:auto;font-size:.85rem;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.4rem">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6l7-3Z"/><path d="M9 12l2 2 4-4"/></svg>
+        Secure checkout
+      </span>
+    </div>
+  </header>
+
+  <main class="wrap section" style="padding-top:24px">
+    <h1 style="margin-bottom:.1em">Checkout</h1>
+    <p class="lead" style="margin-bottom:1.6rem">Just the essentials. Pay cash when it arrives.</p>
+
+    <form class="checkout" onsubmit="return false">
+      <!-- LEFT: details -->
+      <div>
+        <section style="background:var(--bone-2);border:1px solid var(--line);border-radius:var(--r-md);padding:18px;margin-bottom:18px">
+          <h3 style="font-size:1.05rem;margin-bottom:1rem">Delivery details</h3>
+          <div class="field">
+            <label for="name">Full name</label>
+            <input id="name" type="text" autocomplete="name" placeholder="আপনার নাম / Your name" required />
+          </div>
+          <div class="field">
+            <label for="phone">Mobile number</label>
+            <input id="phone" type="tel" autocomplete="tel" inputmode="numeric" placeholder="01XXXXXXXXX" required />
+          </div>
+          <div class="field">
+            <label for="address">Full address</label>
+            <textarea id="address" autocomplete="street-address" placeholder="House, road, area, district"></textarea>
+          </div>
+          <div class="field" style="margin-bottom:0">
+            <label for="area">Delivery zone</label>
+            <select id="area">
+              <option value="60">Inside Dhaka — ৳60 (24–48 hrs)</option>
+              <option value="120">Outside Dhaka — ৳120 (48–72 hrs)</option>
+            </select>
+          </div>
+        </section>
+
+        <section style="background:var(--bone-2);border:1px solid var(--line);border-radius:var(--r-md);padding:18px">
+          <h3 style="font-size:1.05rem;margin-bottom:1rem">Payment</h3>
+          <div class="pay-options">
+            <label class="pay-opt active">
+              <input type="radio" name="pay" value="cod" checked />
+              <span><b>Cash on Delivery</b><span>Pay the rider when it arrives</span></span>
+              <span class="tag">Recommended</span>
+            </label>
+            <label class="pay-opt">
+              <input type="radio" name="pay" value="bkash" />
+              <span><b>bKash / Nagad</b><span>Pay now via mobile wallet</span></span>
+            </label>
+          </div>
+          <p style="font-size:.78rem;color:var(--ink-soft);margin:0">No advance needed for COD. We'll send an SMS confirmation after you place the order.</p>
+        </section>
+      </div>
+
+      <!-- RIGHT: summary -->
+      <aside>
+        <div class="summary">
+          <h3 style="font-size:1.05rem;margin-bottom:.8rem">Your bag</h3>
+          <div class="mini-item">
+            <span class="ph"></span>
+            <div><div class="n">Pour-over Kettle</div><div class="q">Matte Charcoal · Qty 1</div></div>
+            <div class="p">৳1,690</div>
+          </div>
+          <div class="mini-item" style="border-bottom:none">
+            <span class="ph"></span>
+            <div><div class="n">Mist Aroma Diffuser</div><div class="q">Qty 1</div></div>
+            <div class="p">৳1,250</div>
+          </div>
+
+          <div class="line" style="margin-top:.6rem"><span>Subtotal</span><span>৳2,940</span></div>
+          <div class="line"><span>Delivery</span><span>৳60</span></div>
+          <div class="line total"><span>Total</span><b>৳3,000</b></div>
+
+          <button class="btn btn-primary btn-block btn-lg" style="margin-top:1rem" onclick="alert('Demo checkout — order would be placed here (COD).')">Place order · COD</button>
+          <p style="font-size:.76rem;color:var(--ink-soft);text-align:center;margin:.8rem 0 0">By ordering you agree to our terms. Questions? <a href="https://wa.me/8801000000000" style="color:var(--accent);font-weight:600">WhatsApp us</a>.</p>
+
+          <div class="pay-badges" style="justify-content:center;margin-top:1rem">
+            <span style="background:#fff;border:1px solid var(--line);color:var(--ink)">COD</span>
+            <span style="background:#fff;border:1px solid var(--line);color:var(--ink)">bKash</span>
+            <span style="background:#fff;border:1px solid var(--line);color:var(--ink)">Nagad</span>
+          </div>
+        </div>
+      </aside>
+    </form>
+  </main>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
