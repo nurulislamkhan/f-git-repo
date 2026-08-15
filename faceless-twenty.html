@@ -89,9 +89,28 @@
   .name{
     font-size:20px; font-weight:700; letter-spacing:-.02em; margin:0 0 2px;
   }
+  .name a{
+    color:var(--ink); text-decoration:none;
+    border-bottom:2px solid var(--accent-line); padding-bottom:1px;
+  }
+  .name a:hover{color:var(--accent); border-bottom-color:var(--accent)}
+  .name a:focus-visible{
+    outline:2px solid var(--accent); outline-offset:3px; border-radius:2px;
+  }
   .person{
     font-family:var(--mono); font-size:12px; color:var(--ink-faint); margin:0 0 10px;
   }
+  .links{
+    display:flex; flex-wrap:wrap; gap:14px; margin:12px 0 0;
+    font-family:var(--mono); font-size:11.5px; letter-spacing:.02em;
+  }
+  .links a{
+    color:var(--ink-soft); text-decoration:none;
+    border-bottom:1px solid var(--rule); padding-bottom:2px;
+  }
+  .links a:hover{color:var(--accent); border-bottom-color:var(--accent)}
+  .links a:focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:2px}
+  .links a::before{content:"↗ "; color:var(--accent); opacity:.75}
   .niche{
     display:inline-block; font-size:12.5px; color:var(--ink-soft);
     border-left:2px solid var(--accent-line); padding-left:9px; margin:0 0 12px;
@@ -180,11 +199,12 @@
 
     <article class="row">
       <div class="who">
-        <p class="name">Fireship</p>
+        <p class="name"><a href="https://www.youtube.com/channel/UCsBjURrPoezykLs9EqgamOA" target="_blank" rel="noopener">Fireship</a></p>
         <p class="person">Jeff Delaney</p>
         <p class="niche">Web development · AI coding · dev-tool news</p>
         <p class="fmt">Zero camera. Fast-cut screen capture, code, motion graphics, memes, deadpan voiceover. The <em>100 Seconds of Code</em> series enforces a strict 100-second runtime.</p>
         <p class="steal"><b>Steal this</b>Ruthless runtime discipline plus a named, repeatable series format.</p>
+        <p class="links"><a href="https://www.youtube.com/channel/UCsBjURrPoezykLs9EqgamOA" target="_blank" rel="noopener">YouTube channel</a></p>
       </div>
       <div class="metrics">
         <div class="subs">4.2M<small>Subscribers</small></div>
@@ -195,11 +215,12 @@
 
     <article class="row">
       <div class="who">
-        <p class="name">Bro Code</p>
+        <p class="name"><a href="https://www.youtube.com/channel/UC4SVo0Ue36XCfOyb5Lh1viQ" target="_blank" rel="noopener">Bro Code</a></p>
         <p class="person">Anonymous · US-based programmer</p>
         <p class="niche">Full free programming courses — Java, Python, C++, JavaScript</p>
         <p class="fmt">Pure screen recording with calm voiceover. Four-to-twelve-hour full courses, chaptered into dozens of standalone videos.</p>
         <p class="steal"><b>Steal this</b>Publish the long-form course <em>and</em> every chapter as separate videos — each chapter ranks on its own search term.</p>
+        <p class="links"><a href="https://www.youtube.com/channel/UC4SVo0Ue36XCfOyb5Lh1viQ" target="_blank" rel="noopener">YouTube channel</a></p>
       </div>
       <div class="metrics">
         <div class="subs">3.15M<small>Subscribers</small></div>
@@ -210,11 +231,12 @@
 
     <article class="row">
       <div class="who">
-        <p class="name">The Net Ninja</p>
+        <p class="name"><a href="https://www.youtube.com/channel/UCW5YeuERMmlnqo4oq8vwUpg" target="_blank" rel="noopener">The Net Ninja</a></p>
         <p class="person">Shaun Pelling · UK</p>
         <p class="niche">Web development — JavaScript, React, Vue, Node, CSS</p>
         <p class="fmt">Screen recording only, calm and patient delivery, organised into tight playlist series. Near-daily uploads for close to a decade.</p>
         <p class="steal"><b>Steal this</b>Series-first structure. Never publish an orphan video.</p>
+        <p class="links"><a href="https://www.youtube.com/channel/UCW5YeuERMmlnqo4oq8vwUpg" target="_blank" rel="noopener">YouTube channel</a><a href="https://netninja.dev/" target="_blank" rel="noopener">netninja.dev</a></p>
       </div>
       <div class="metrics">
         <div class="subs">1.86M<small>Subscribers</small></div>
@@ -225,11 +247,12 @@
 
     <article class="row">
       <div class="who">
-        <p class="name">excelisfun</p>
+        <p class="name"><a href="https://www.youtube.com/user/ExcelIsFun" target="_blank" rel="noopener">excelisfun</a></p>
         <p class="person">Mike Girvin · Highline College instructor</p>
         <p class="niche">Excel &amp; Power BI — the highest-ROI freelance skill here</p>
         <p class="fmt">Screen only. No camera, no frills, running since 2008. Ships downloadable practice files with the videos — 10,000 of them, plus 20 free full classes.</p>
         <p class="steal"><b>Steal this</b>The downloadable-workbook hook converts passive viewers into practising students.</p>
+        <p class="links"><a href="https://www.youtube.com/user/ExcelIsFun" target="_blank" rel="noopener">YouTube channel</a></p>
       </div>
       <div class="metrics">
         <div class="subs">1.4M<small>Subscribers</small></div>
@@ -240,11 +263,12 @@
 
     <article class="row">
       <div class="who">
-        <p class="name">Derek Banas</p>
+        <p class="name"><a href="https://www.youtube.com/channel/UCwRXb5dUK4cvsHbx-rGzSgw" target="_blank" rel="noopener">Derek Banas</a></p>
         <p class="person">Derek Banas</p>
         <p class="niche">Programming · mobile · web development</p>
         <p class="fmt">Screen and voiceover. Known for condensed "learn an entire language in one video" tutorials — extreme information density.</p>
         <p class="steal"><b>Steal this</b>The "entire X in one video" format as a category-defining hook.</p>
+        <p class="links"><a href="https://www.youtube.com/channel/UCwRXb5dUK4cvsHbx-rGzSgw" target="_blank" rel="noopener">YouTube channel</a></p>
       </div>
       <div class="metrics">
         <div class="subs">1.3M<small>Subscribers</small></div>
@@ -255,11 +279,12 @@
 
     <article class="row">
       <div class="who">
-        <p class="name">sentdex</p>
+        <p class="name"><a href="https://www.youtube.com/channel/UCfzlCWGWYyIQ0aLC5w48gBQ" target="_blank" rel="noopener">sentdex</a></p>
         <p class="person">Harrison Kinsley</p>
         <p class="niche">Python · machine learning · data &amp; finance automation</p>
         <p class="fmt">Screen recording and live-coding with voiceover. Teaches by building real projects end to end, in one of the highest-paying skill niches on this list.</p>
         <p class="steal"><b>Steal this</b>Build a product the audience needs <em>after</em> they finish the free series — he sells his own book rather than living on ad revenue.</p>
+        <p class="links"><a href="https://www.youtube.com/channel/UCfzlCWGWYyIQ0aLC5w48gBQ" target="_blank" rel="noopener">YouTube channel</a><a href="https://hkinsley.com/" target="_blank" rel="noopener">hkinsley.com</a></p>
       </div>
       <div class="metrics">
         <div class="subs">1M+<small>Subscribers</small></div>
@@ -270,11 +295,12 @@
 
     <article class="row">
       <div class="who">
-        <p class="name">NeetCode</p>
+        <p class="name"><a href="https://www.youtube.com/channel/UC_mYaQAE6-71rjSN6CeCA-g" target="_blank" rel="noopener">NeetCode</a></p>
         <p class="person">Anonymous · ex-Google engineer</p>
         <p class="niche">Coding-interview prep — tied directly to six-figure jobs</p>
         <p class="fmt">Whiteboard-style diagrams and code editor with voiceover. Identity deliberately private; platform used by over a million developers.</p>
         <p class="steal"><b>Steal this</b>He has publicly told the story of failing a Google interview in 2019 and passing in 2022 — entirely without a face. Vulnerability doesn't require a camera.</p>
+        <p class="links"><a href="https://www.youtube.com/channel/UC_mYaQAE6-71rjSN6CeCA-g" target="_blank" rel="noopener">YouTube channel</a></p>
       </div>
       <div class="metrics">
         <div class="subs">1M+<small>Subscribers</small></div>
@@ -285,11 +311,12 @@
 
     <article class="row">
       <div class="who">
-        <p class="name">TheAIGRID</p>
+        <p class="name"><a href="https://www.youtube.com/@TheAiGrid" target="_blank" rel="noopener">TheAIGRID</a></p>
         <p class="person">Anonymous</p>
         <p class="niche">AI tools, models &amp; practical applications</p>
         <p class="fmt">Screen recordings of AI tools with voiceover analysis. In-depth demos of new software, published fast — in this niche speed beats polish.</p>
         <p class="steal"><b>Steal this</b>Speed-to-publish on new tool launches is a moat.</p>
+        <p class="links"><a href="https://www.youtube.com/@TheAiGrid" target="_blank" rel="noopener">YouTube channel</a></p>
       </div>
       <div class="metrics">
         <div class="subs">374K<small>Subscribers</small></div>
@@ -300,11 +327,12 @@
 
     <article class="row">
       <div class="who">
-        <p class="name">Wes Roth</p>
+        <p class="name"><a href="https://www.youtube.com/@WesRoth" target="_blank" rel="noopener">Wes Roth</a></p>
         <p class="person">Wes Roth</p>
         <p class="niche">AI applied to business, productivity &amp; strategy</p>
         <p class="fmt">Screen and voiceover analysis, no on-camera presence. Frames AI news through a "what does this mean for your income" lens rather than a technical one.</p>
         <p class="steal"><b>Steal this</b>Translate technical news into money implications — it addresses a far larger audience.</p>
+        <p class="links"><a href="https://www.youtube.com/@WesRoth" target="_blank" rel="noopener">YouTube channel</a></p>
       </div>
       <div class="metrics">
         <div class="subs">300K<small>Subscribers</small></div>
@@ -315,11 +343,12 @@
 
     <article class="row">
       <div class="who">
-        <p class="name">Trading Rush</p>
+        <p class="name"><a href="https://www.youtube.com/channel/UCgY_eHY4NCTcRnU6CCZXWng" target="_blank" rel="noopener">Trading Rush</a></p>
         <p class="person">Anonymous</p>
         <p class="niche">Data-driven trading education — stocks &amp; forex</p>
         <p class="fmt">Charts and screen capture with voiceover. Built a brand on one repeatable evidence-based format: <em>"I tested this strategy 100 times, here is the real win rate."</em> 10,000+ trades published. Also gives away a free backtester web app.</p>
         <p class="steal"><b>Steal this</b>One repeatable, testable format that produces infinite episodes. Anonymity is irrelevant when the data does the talking.</p>
+        <p class="links"><a href="https://www.youtube.com/channel/UCgY_eHY4NCTcRnU6CCZXWng" target="_blank" rel="noopener">YouTube channel</a><a href="https://tradingrush.net/" target="_blank" rel="noopener">tradingrush.net</a></p>
       </div>
       <div class="metrics">
         <div class="subs">—<small>Unconfirmed</small></div>
@@ -342,11 +371,12 @@
 
     <article class="row">
       <div class="who">
-        <p class="name">Kevin Stratvert</p>
+        <p class="name"><a href="https://www.youtube.com/channel/UCfJT_eYDTmDE-ovKaxVE1ig" target="_blank" rel="noopener">Kevin Stratvert</a></p>
         <p class="person">Kevin Stratvert · ex-Microsoft</p>
         <p class="niche">Microsoft 365 · Excel · Teams · AI tools</p>
         <p class="fmt">Screen recording fills roughly 95% of the frame, with a small webcam presence in many videos. Now earns more from YouTube than he did at Microsoft.</p>
         <p class="steal"><b>Steal this</b>The fictional-company device — every tutorial runs inside the invented "Kevin Cookie Company", giving him consistent example data <em>and</em> a personality hook with no acting required.</p>
+        <p class="links"><a href="https://www.youtube.com/channel/UCfJT_eYDTmDE-ovKaxVE1ig" target="_blank" rel="noopener">YouTube channel</a><a href="https://kevinstratvert.com/" target="_blank" rel="noopener">kevinstratvert.com</a></p>
       </div>
       <div class="metrics">
         <div class="subs">4.37M<small>Subscribers</small></div>
@@ -357,11 +387,12 @@
 
     <article class="row">
       <div class="who">
-        <p class="name">Traversy Media</p>
+        <p class="name"><a href="https://www.youtube.com/@TraversyMedia" target="_blank" rel="noopener">Traversy Media</a></p>
         <p class="person">Brad Traversy</p>
         <p class="niche">Web development &amp; freelance dev skills</p>
         <p class="fmt">Code editor dominates the frame; occasional face in intros and career-advice videos. Active since 2009. Project-based crash courses.</p>
         <p class="steal"><b>Steal this</b>Every tutorial ends with an artifact the viewer can show a client.</p>
+        <p class="links"><a href="https://www.youtube.com/@TraversyMedia" target="_blank" rel="noopener">YouTube channel</a><a href="https://www.traversymedia.com/" target="_blank" rel="noopener">traversymedia.com</a></p>
       </div>
       <div class="metrics">
         <div class="subs">2.41M<small>Subscribers</small></div>
@@ -372,11 +403,12 @@
 
     <article class="row">
       <div class="who">
-        <p class="name">Corey Schafer</p>
+        <p class="name"><a href="https://www.youtube.com/channel/UCCezIgC97PvUuR4_gbFUs5g" target="_blank" rel="noopener">Corey Schafer</a></p>
         <p class="person">Corey Schafer</p>
         <p class="niche">Python · SQL · Git · dev environments</p>
         <p class="fmt">Screen recording, rarely on camera. Only ~275 videos for ~109M views — roughly 400K views per video, the highest quality-per-upload ratio on this list.</p>
         <p class="steal"><b>Steal this</b>Depth over frequency. One definitive video per topic beats ten shallow ones.</p>
+        <p class="links"><a href="https://www.youtube.com/channel/UCCezIgC97PvUuR4_gbFUs5g" target="_blank" rel="noopener">YouTube channel</a></p>
       </div>
       <div class="metrics">
         <div class="subs">1.54M<small>Subscribers</small></div>
@@ -387,11 +419,12 @@
 
     <article class="row">
       <div class="who">
-        <p class="name">Wholesale Ted</p>
+        <p class="name"><a href="https://www.youtube.com/channel/UCC8wczy7734jKPhiR2UkS9A" target="_blank" rel="noopener">Wholesale Ted</a></p>
         <p class="person">Sarah Chrisp · New Zealand</p>
         <p class="niche">E-commerce — print-on-demand, Etsy, Shopify, dropshipping</p>
         <p class="fmt">Built the channel from 2014 on animation, screen recordings and voiceover; appears on camera more in recent years. The closest thing here to a pure faceless-to-e-commerce success story.</p>
         <p class="steal"><b>Steal this</b>Animated explainer plus screen demo is a proven e-com teaching format — study her early catalogue, not the recent videos.</p>
+        <p class="links"><a href="https://www.youtube.com/channel/UCC8wczy7734jKPhiR2UkS9A" target="_blank" rel="noopener">YouTube channel</a><a href="https://wholesaleted.com/" target="_blank" rel="noopener">wholesaleted.com</a></p>
       </div>
       <div class="metrics">
         <div class="subs">1.46M<small>Subscribers</small></div>
@@ -402,11 +435,12 @@
 
     <article class="row">
       <div class="who">
-        <p class="name">Excel Campus</p>
+        <p class="name"><a href="https://www.youtube.com/channel/UCSxX7Vgyu9iThxPE1jSDFdw" target="_blank" rel="noopener">Excel Campus</a></p>
         <p class="person">Jon Acampora</p>
         <p class="niche">Excel · VBA · dashboards · data analysis</p>
         <p class="fmt">Screen recording with small presenter presence. Heavy on downloadable workbooks and email capture — the most disciplined free-video → list → paid-course funnel in the Excel space.</p>
         <p class="steal"><b>Steal this</b>The funnel architecture, not just the content.</p>
+        <p class="links"><a href="https://www.youtube.com/channel/UCSxX7Vgyu9iThxPE1jSDFdw" target="_blank" rel="noopener">YouTube channel</a><a href="https://www.excelcampus.com/" target="_blank" rel="noopener">excelcampus.com</a></p>
       </div>
       <div class="metrics">
         <div class="subs">698K<small>Subscribers</small></div>
@@ -417,11 +451,12 @@
 
     <article class="row">
       <div class="who">
-        <p class="name">Greg Gottfried</p>
+        <p class="name"><a href="https://www.youtube.com/channel/UCZAoatH4HngcEuCtOWuSX2A" target="_blank" rel="noopener">Greg Gottfried</a></p>
         <p class="person">Greg Gottfried</p>
         <p class="niche">Print-on-demand &amp; YouTube affiliate marketing</p>
         <p class="fmt">Step-by-step screen-share tutorials, 28 Udemy courses, reported seven-figure lifetime earnings. Notably, he <em>teaches the no-face method itself</em> — his affiliate course explicitly covers recording without appearing on camera.</p>
         <p class="steal"><b>Steal this</b>Your nearest direct template. An individual, in the online-earning niche, screen-first, who openly treats showing your face as optional.</p>
+        <p class="links"><a href="https://www.youtube.com/channel/UCZAoatH4HngcEuCtOWuSX2A" target="_blank" rel="noopener">YouTube channel</a><a href="https://greggottfried.thinkific.com/" target="_blank" rel="noopener">greggottfried.thinkific.com</a></p>
       </div>
       <div class="metrics">
         <div class="subs">548K<small>Subscribers</small></div>
@@ -432,11 +467,12 @@
 
     <article class="row">
       <div class="who">
-        <p class="name">DesignCourse</p>
+        <p class="name"><a href="https://www.youtube.com/channel/UCVyRiMvfUNMA1UPlDPzG5Ow" target="_blank" rel="noopener">DesignCourse</a></p>
         <p class="person">Gary Simon · 20+ yr freelance designer</p>
         <p class="niche">UI/UX design &amp; frontend — a top freelance skill pairing</p>
         <p class="fmt">Screen-share design work — you watch the cursor, not the person. Occasional face in intros. Nearly 100 courses published across platforms.</p>
         <p class="steal"><b>Steal this</b>"Watch me actually do the paid work" beats "here are 10 tips."</p>
+        <p class="links"><a href="https://www.youtube.com/channel/UCVyRiMvfUNMA1UPlDPzG5Ow" target="_blank" rel="noopener">YouTube channel</a><a href="https://designcourse.com/" target="_blank" rel="noopener">designcourse.com</a></p>
       </div>
       <div class="metrics">
         <div class="subs">500K+<small>Subscribers</small></div>
@@ -447,11 +483,12 @@
 
     <article class="row">
       <div class="who">
-        <p class="name">Grant Abbitt</p>
+        <p class="name"><a href="https://www.youtube.com/channel/UCZFUrFoqvqlN8seaAeEwjlw" target="_blank" rel="noopener">Grant Abbitt</a></p>
         <p class="person">Grant Abbitt · UK</p>
         <p class="niche">Blender · 3D modelling · game art</p>
         <p class="fmt">Blender viewport screen capture with voiceover, limited on-camera presence. Freelance artist and teacher of roughly 15 years, specialising in beginner-first pathways through intimidating software.</p>
         <p class="steal"><b>Steal this</b>Structured beginner "pathways" rather than scattered tutorials.</p>
+        <p class="links"><a href="https://www.youtube.com/channel/UCZFUrFoqvqlN8seaAeEwjlw" target="_blank" rel="noopener">YouTube channel</a><a href="https://www.gabbitt.co.uk/" target="_blank" rel="noopener">gabbitt.co.uk</a></p>
       </div>
       <div class="metrics">
         <div class="subs">500K+<small>Subscribers</small></div>
@@ -462,11 +499,12 @@
 
     <article class="row">
       <div class="who">
-        <p class="name">Ryan Hogue</p>
+        <p class="name"><a href="https://www.youtube.com/channel/UChd9BBD7NWmkbwhsmV2-XoA" target="_blank" rel="noopener">Ryan Hogue</a></p>
         <p class="person">Ryan Hogue · ex-front-end dev</p>
         <p class="niche">Amazon FBA · Merch · KDP · print-on-demand · AdSense</p>
         <p class="fmt">Screen-share heavy — dashboards, listings, real income reports — with some on-camera presence. Publicly documented earnings from $53K (2017) to $175K+ (2020).</p>
         <p class="steal"><b>Steal this</b>Public income reporting as both a content engine and a trust mechanism. The numbers on screen do the work a face would otherwise do.</p>
+        <p class="links"><a href="https://www.youtube.com/channel/UChd9BBD7NWmkbwhsmV2-XoA" target="_blank" rel="noopener">YouTube channel</a><a href="https://ryanhogue.com/" target="_blank" rel="noopener">ryanhogue.com</a></p>
       </div>
       <div class="metrics">
         <div class="subs">200K+<small>Subscribers</small></div>
@@ -477,11 +515,12 @@
 
     <article class="row">
       <div class="who">
-        <p class="name">Detour Shirts</p>
+        <p class="name"><a href="https://www.youtube.com/@DetourShirts" target="_blank" rel="noopener">Detour Shirts</a></p>
         <p class="person">Juna Duncan</p>
         <p class="niche">Print-on-demand t-shirts · Merch by Amazon · design workflow</p>
         <p class="fmt">Step-by-step screen recording tutorials covering design tools, listings and keyword research. Narrow niche, deep coverage.</p>
         <p class="steal"><b>Steal this</b>Sell the exact assets you use on screen — the tutorials double as product demos for their own digital downloads.</p>
+        <p class="links"><a href="https://www.youtube.com/@DetourShirts" target="_blank" rel="noopener">YouTube channel</a><a href="https://www.detourshirts.com/" target="_blank" rel="noopener">detourshirts.com</a></p>
       </div>
       <div class="metrics">
         <div class="subs">150K+<small>Subscribers</small></div>

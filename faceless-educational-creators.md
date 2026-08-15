@@ -24,6 +24,7 @@ Entries are split into two tiers because "faceless" is a spectrum, and being hon
 Never (or essentially never) on camera. Voice + screen only. These are the purest models to copy.
 
 ### 1. Fireship — Jeff Delaney
+- **Channel:** [https://www.youtube.com/channel/UCsBjURrPoezykLs9EqgamOA](https://www.youtube.com/channel/UCsBjURrPoezykLs9EqgamOA)
 - **Niche:** Web development, AI coding, dev-tool news
 - **Scale:** ~4.2M subscribers · ~716M total views · ~824 videos
 - **Format:** Zero camera. Fast-cut screen capture, code, motion graphics, memes, deadpan voiceover. The "100 Seconds of Code" series enforces a strict 100-second runtime.
@@ -31,6 +32,7 @@ Never (or essentially never) on camera. Voice + screen only. These are the pures
 - **Steal this:** Ruthless runtime discipline + a named, repeatable series format.
 
 ### 2. Bro Code
+- **Channel:** [https://www.youtube.com/channel/UC4SVo0Ue36XCfOyb5Lh1viQ](https://www.youtube.com/channel/UC4SVo0Ue36XCfOyb5Lh1viQ)
 - **Niche:** Full free programming courses (Java, Python, C++, JavaScript, and more)
 - **Scale:** ~3.15M subscribers · ~193M views
 - **Format:** Pure screen recording with calm voiceover. 4–12 hour full courses, chaptered into dozens of standalone videos.
@@ -38,6 +40,7 @@ Never (or essentially never) on camera. Voice + screen only. These are the pures
 - **Steal this:** Publish the long-form course *and* every chapter as separate videos.
 
 ### 3. The Net Ninja — Shaun Pelling
+- **Channel:** [https://www.youtube.com/channel/UCW5YeuERMmlnqo4oq8vwUpg](https://www.youtube.com/channel/UCW5YeuERMmlnqo4oq8vwUpg) · **Site:** [https://netninja.dev/](https://netninja.dev/)
 - **Niche:** Web development (JavaScript, React, Vue, Node, CSS, Python)
 - **Scale:** ~1.86M subscribers · 2,000+ tutorial videos
 - **Format:** Screen recording only, calm and patient delivery, organized into tight playlist series.
@@ -45,6 +48,7 @@ Never (or essentially never) on camera. Voice + screen only. These are the pures
 - **Steal this:** Series-first structure. Never publish an orphan video.
 
 ### 4. excelisfun — Mike Girvin
+- **Channel:** [https://www.youtube.com/user/ExcelIsFun](https://www.youtube.com/user/ExcelIsFun)
 - **Niche:** Excel and Power BI — arguably the highest-ROI freelance skill on this list
 - **Scale:** ~1.4M subscribers · ~164.5M views · ~3,875 videos
 - **Format:** Screen only. No camera, no frills. Ships downloadable practice files with videos.
@@ -52,6 +56,7 @@ Never (or essentially never) on camera. Voice + screen only. These are the pures
 - **Steal this:** The downloadable-workbook hook — it converts passive viewers into practicing students.
 
 ### 5. Derek Banas
+- **Channel:** [https://www.youtube.com/channel/UCwRXb5dUK4cvsHbx-rGzSgw](https://www.youtube.com/channel/UCwRXb5dUK4cvsHbx-rGzSgw)
 - **Niche:** Programming, mobile, and web development
 - **Scale:** ~1.3M subscribers · ~124.9M views · ~1,233 videos
 - **Format:** Screen + voiceover. Famous for "learn an entire language in one video" condensed tutorials.
@@ -59,6 +64,7 @@ Never (or essentially never) on camera. Voice + screen only. These are the pures
 - **Steal this:** The "entire X in one video" format as a category-defining hook.
 
 ### 6. sentdex — Harrison Kinsley
+- **Channel:** [https://www.youtube.com/channel/UCfzlCWGWYyIQ0aLC5w48gBQ](https://www.youtube.com/channel/UCfzlCWGWYyIQ0aLC5w48gBQ) · **Site:** [https://hkinsley.com/](https://hkinsley.com/)
 - **Niche:** Python, machine learning, data analysis, finance/algorithmic automation
 - **Scale:** 1M+ subscribers
 - **Format:** Screen recording, live-coding, voiceover. Teaches by building real projects end to end.
@@ -66,6 +72,7 @@ Never (or essentially never) on camera. Voice + screen only. These are the pures
 - **Steal this:** Build a product the audience needs *after* they finish the free series.
 
 ### 7. NeetCode
+- **Channel:** [https://www.youtube.com/channel/UC_mYaQAE6-71rjSN6CeCA-g](https://www.youtube.com/channel/UC_mYaQAE6-71rjSN6CeCA-g)
 - **Niche:** Coding-interview preparation — directly tied to landing six-figure jobs
 - **Scale:** ~1M+ subscribers; platform used by 1M+ developers
 - **Format:** Whiteboard-style diagrams + code editor + voiceover. Identity deliberately private.
@@ -73,6 +80,7 @@ Never (or essentially never) on camera. Voice + screen only. These are the pures
 - **Steal this:** You can tell a vulnerable personal story with zero camera. The story is the trust-builder, not your face.
 
 ### 8. TheAIGRID
+- **Channel:** [https://www.youtube.com/@TheAiGrid](https://www.youtube.com/@TheAiGrid)
 - **Niche:** AI tools, models, and practical applications
 - **Scale:** ~374K subscribers
 - **Format:** Screen recordings of AI tools with voiceover analysis. No camera, creator anonymous.
@@ -80,6 +88,7 @@ Never (or essentially never) on camera. Voice + screen only. These are the pures
 - **Steal this:** Speed-to-publish on new tool launches is a moat.
 
 ### 9. Wes Roth
+- **Channel:** [https://www.youtube.com/@WesRoth](https://www.youtube.com/@WesRoth)
 - **Niche:** AI tools applied to business, productivity, and strategy
 - **Scale:** ~300K subscribers · channel started June 2020
 - **Format:** Screen + voiceover analysis. No on-camera presence.
@@ -87,6 +96,7 @@ Never (or essentially never) on camera. Voice + screen only. These are the pures
 - **Steal this:** Translate technical news into money implications.
 
 ### 10. Trading Rush
+- **Channel:** [https://www.youtube.com/channel/UCgY_eHY4NCTcRnU6CCZXWng](https://www.youtube.com/channel/UCgY_eHY4NCTcRnU6CCZXWng) · **Site:** [https://tradingrush.net/](https://tradingrush.net/)
 - **Niche:** Data-driven trading education (stocks and forex)
 - **Scale:** 10,000+ trades tested and published; audience in the hundreds of thousands
 - **Format:** Charts and screen capture with voiceover. Creator anonymous. Also builds and gives away tools (the free Trading Rush BackTester web app).
@@ -101,6 +111,7 @@ Never (or essentially never) on camera. Voice + screen only. These are the pures
 Screen recording dominates the frame. Some use a small webcam bubble; some appear briefly in intros or occasional videos. Still overwhelmingly "screen-first" — good models if you want *some* personal presence without being an on-camera performer.
 
 ### 11. Kevin Stratvert
+- **Channel:** [https://www.youtube.com/channel/UCfJT_eYDTmDE-ovKaxVE1ig](https://www.youtube.com/channel/UCfJT_eYDTmDE-ovKaxVE1ig) · **Site:** [https://kevinstratvert.com/](https://kevinstratvert.com/)
 - **Niche:** Microsoft 365, Excel, Word, Teams, PowerPoint, AI tools
 - **Scale:** ~4.37M subscribers
 - **Format:** Screen recording fills ~95% of the frame; small webcam presence in many videos. Ex-Microsoft employee who now earns more from YouTube than he did there.
@@ -108,6 +119,7 @@ Screen recording dominates the frame. Some use a small webcam bubble; some appea
 - **Steal this:** The fictional-company device. It gives you consistent example data *and* a personality hook with no acting required.
 
 ### 12. Traversy Media — Brad Traversy
+- **Channel:** [https://www.youtube.com/@TraversyMedia](https://www.youtube.com/@TraversyMedia) · **Site:** [https://www.traversymedia.com/](https://www.traversymedia.com/)
 - **Niche:** Web development and freelance dev skills
 - **Scale:** ~2.41M subscribers · ~230M views · ~1,023 videos
 - **Format:** Code editor dominates. Occasional face in intros and career/advice videos. Active since 2009.
@@ -115,6 +127,7 @@ Screen recording dominates the frame. Some use a small webcam bubble; some appea
 - **Steal this:** Every tutorial should end with an artifact the viewer can show a client.
 
 ### 13. Corey Schafer
+- **Channel:** [https://www.youtube.com/channel/UCCezIgC97PvUuR4_gbFUs5g](https://www.youtube.com/channel/UCCezIgC97PvUuR4_gbFUs5g)
 - **Niche:** Python, SQL, Git, terminal, dev environments
 - **Scale:** ~1.54M subscribers · ~109M views · ~275 videos
 - **Format:** Screen recording; rarely on camera.
@@ -122,6 +135,7 @@ Screen recording dominates the frame. Some use a small webcam bubble; some appea
 - **Steal this:** Depth over frequency. One definitive video per topic.
 
 ### 14. Wholesale Ted — Sarah Chrisp
+- **Channel:** [https://www.youtube.com/channel/UCC8wczy7734jKPhiR2UkS9A](https://www.youtube.com/channel/UCC8wczy7734jKPhiR2UkS9A) · **Site:** [https://wholesaleted.com/](https://wholesaleted.com/)
 - **Niche:** E-commerce — print-on-demand, Etsy, Shopify, dropshipping, AI for e-com
 - **Scale:** ~1.46M subscribers · running since 2014
 - **Format:** Built the channel on animation, screen recordings, and voiceover. Appears on camera more in recent years.
@@ -130,6 +144,7 @@ Screen recording dominates the frame. Some use a small webcam bubble; some appea
 - *Note: she is now the visible face of the brand — study her early catalogue for the faceless playbook.*
 
 ### 15. Excel Campus — Jon Acampora
+- **Channel:** [https://www.youtube.com/channel/UCSxX7Vgyu9iThxPE1jSDFdw](https://www.youtube.com/channel/UCSxX7Vgyu9iThxPE1jSDFdw) · **Site:** [https://www.excelcampus.com/](https://www.excelcampus.com/)
 - **Niche:** Excel, VBA, dashboards, data analysis
 - **Scale:** ~698K subscribers · ~85.6M views · ~683 videos
 - **Format:** Screen recording with small presenter presence. Heavy on downloadable workbooks and email-list capture.
@@ -137,6 +152,7 @@ Screen recording dominates the frame. Some use a small webcam bubble; some appea
 - **Steal this:** The funnel architecture, not just the content.
 
 ### 16. Greg Gottfried
+- **Channel:** [https://www.youtube.com/channel/UCZAoatH4HngcEuCtOWuSX2A](https://www.youtube.com/channel/UCZAoatH4HngcEuCtOWuSX2A) · **Site:** [https://greggottfried.thinkific.com/](https://greggottfried.thinkific.com/)
 - **Niche:** Print-on-demand and YouTube affiliate marketing
 - **Scale:** ~548K subscribers · 28 Udemy courses · reported 7-figure lifetime earnings
 - **Format:** Step-by-step screen-share tutorials. Notably, he *teaches the no-face method itself* — his affiliate course explicitly covers recording without appearing on camera.
@@ -144,6 +160,7 @@ Screen recording dominates the frame. Some use a small webcam bubble; some appea
 - **Steal this:** Study his structure closely — this is your nearest template.
 
 ### 17. DesignCourse — Gary Simon
+- **Channel:** [https://www.youtube.com/channel/UCVyRiMvfUNMA1UPlDPzG5Ow](https://www.youtube.com/channel/UCVyRiMvfUNMA1UPlDPzG5Ow) · **Site:** [https://designcourse.com/](https://designcourse.com/)
 - **Niche:** UI/UX design and frontend — a top-tier freelance skill pairing
 - **Scale:** ~500K+ subscribers · ~500K views/month · ~100 courses published across platforms
 - **Format:** Screen-share design work — you watch the cursor, not the person. Occasional face in intros.
@@ -151,6 +168,7 @@ Screen recording dominates the frame. Some use a small webcam bubble; some appea
 - **Steal this:** "Watch me actually do the paid work" beats "here are 10 tips."
 
 ### 18. Grant Abbitt
+- **Channel:** [https://www.youtube.com/channel/UCZFUrFoqvqlN8seaAeEwjlw](https://www.youtube.com/channel/UCZFUrFoqvqlN8seaAeEwjlw) · **Site:** [https://www.gabbitt.co.uk/](https://www.gabbitt.co.uk/)
 - **Niche:** Blender, 3D modelling, game art — high-demand freelance skill
 - **Scale:** ~500K+ subscribers
 - **Format:** Blender viewport screen capture with voiceover; limited on-camera presence.
@@ -158,6 +176,7 @@ Screen recording dominates the frame. Some use a small webcam bubble; some appea
 - **Steal this:** Structured beginner "pathways" rather than scattered tutorials.
 
 ### 19. Ryan Hogue
+- **Channel:** [https://www.youtube.com/channel/UChd9BBD7NWmkbwhsmV2-XoA](https://www.youtube.com/channel/UChd9BBD7NWmkbwhsmV2-XoA) · **Site:** [https://ryanhogue.com/](https://ryanhogue.com/)
 - **Niche:** Amazon FBA, Amazon Merch, KDP, print-on-demand, AdSense
 - **Scale:** ~200K+ subscribers · publicly documented earnings from $53K (2017) to $175K+ (2020)
 - **Format:** Screen-share heavy — dashboards, listings, real income reports. Some on-camera presence.
@@ -165,6 +184,7 @@ Screen recording dominates the frame. Some use a small webcam bubble; some appea
 - **Steal this:** Public income reporting as a content engine and trust mechanism.
 
 ### 20. Detour Shirts — Juna Duncan
+- **Channel:** [https://www.youtube.com/@DetourShirts](https://www.youtube.com/@DetourShirts) · **Site:** [https://www.detourshirts.com/](https://www.detourshirts.com/)
 - **Niche:** Print-on-demand t-shirts, Merch by Amazon, design workflow
 - **Scale:** ~150K+ subscribers
 - **Format:** Step-by-step screen recording tutorials — design tools, listings, keyword research.
